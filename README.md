@@ -1,0 +1,2 @@
+# 55b730e748cbd1d1-affiliate-marketing-regulatory
+Stop switching between tabs and losing context. Start real-time information without leaving your workflow.  Under 1MB. Zero performance impact on browser speed. Works directly in Chrome, Edge, and Brave — no switching apps required.  ## What's Included  - Affiliate Marketing Regulatory Compliance Checklist — fully configured and ready to use - One-
